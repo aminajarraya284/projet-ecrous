@@ -35,3 +35,8 @@ Au premier chargement de PatchCore, les poids ImageNet officiels (≈ 130 Mo) so
 
 Les images d'exemple proviennent de MVTec AD (P. Bergmann et al., CVPR 2019), sous licence CC BY-NC-SA 4.0 : usage non commercial uniquement.
 https://www.mvtec.com/company/research/datasets/mvtec-ad
+## Application en ligne
+
+L'application est déployée sur Streamlit Community Cloud : https://projet-ecrous-app.streamlit.app/
+
+Au premier chargement de PatchCore, les poids ImageNet officiels (≈ 130 Mo) sont téléchargés puis vérifiés par empreinte SHA-256, ce qui peut prendre une minute.
